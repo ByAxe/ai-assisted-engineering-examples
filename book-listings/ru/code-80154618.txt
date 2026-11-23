@@ -9,8 +9,8 @@ Rules:
 - one decision = one question;
 - if you have no real doubt, do NOT invent a question;
 - do NOT write the document until I answer;
-- after my answers, first list (one line per item) what you understood from them,
-  and only then write the document;
+- after my answers, list what you understood from them, one line per item;
+  wait for my confirmation before writing the document;
 - stick to the attached template; do not add new sections without asking.
 
 [attached document template]
