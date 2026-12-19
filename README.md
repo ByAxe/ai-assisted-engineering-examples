@@ -30,6 +30,10 @@ cd module-0-running-example/audit-log-service
 ./gradlew test
 ```
 
+**Try the next change.** Imagine the service needs a JSON and CSV export that hides the entire value of `metadata.supportContact`. An agent removes email addresses. What would you expect to see if the contact were `queue-7 / agent@example.test`?
+
+[Compare your answer with the free walkthrough](https://edu.alekseilitvinau.com/en/c/course-audit-log-service-case/#course-section-5) · [Разбор на русском](https://edu.alekseilitvinau.com/c/course-audit-log-service-case/#course-section-9)
+
 For a manual local database:
 
 ```bash

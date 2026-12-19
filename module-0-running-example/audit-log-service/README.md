@@ -10,6 +10,10 @@ Audit Log Service is an append-only compliance audit log. Audit events can be in
 
 The test suite uses Testcontainers with PostgreSQL 16.
 
+**Try a design exercise.** Imagine a new export must hide every value of `metadata.supportContact`. How would you test an email address, a queue name and a mix of both in JSON and CSV while keeping the stored event unchanged?
+
+[Compare your answer with the free walkthrough](https://edu.alekseilitvinau.com/en/c/course-audit-log-service-case/#course-section-5) · [Разбор на русском](https://edu.alekseilitvinau.com/c/course-audit-log-service-case/#course-section-9)
+
 For a manual local database:
 
 ```bash
